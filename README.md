@@ -1,2 +1,2 @@
 # Linux notes
-#My first repository
+My first repository
